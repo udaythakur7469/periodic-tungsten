@@ -1,0 +1,29 @@
+# Source
+src/
+tests/
+examples/
+
+# Config
+tsconfig.json
+tsup.config.ts
+jest.config.js
+.eslintrc.js
+.prettierrc
+
+# CI/CD
+.github/
+
+# Documentation (dev only)
+SETUP.md
+PROJECT_STRUCTURE.md
+
+# Development
+*.test.ts
+*.spec.ts
+coverage/
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.*
